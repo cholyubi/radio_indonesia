@@ -12,8 +12,13 @@ Station logo: http://www.akouradio.com/StatImage/<id>.png
 (as built by VRadio.Model.PureStation.get_Image).
 
 Usage:
-  python update_vradio.py                 # download + convert
+  python update_vradio.py                 # download + convert both playlists
   python update_vradio.py --input data.srg --output radio_vradio.m3u
+  python update_vradio.py --input data.srg --output radio_vradio_indonesia.m3u --country ID
+
+Default run writes two files:
+  radio_vradio.m3u            - all stations
+  radio_vradio_indonesia.m3u  - stations from Indonesia only (ISO code ID)
 """
 
 import argparse
@@ -110,7 +115,7 @@ def esc(value):
     return (value or "").replace('"', "'").replace("\r", " ").replace("\n", " ").strip()
 
 
-def convert(xml_bytes, output_path):
+def convert(xml_bytes, output_path, country_iso=None, title="V-Radio"):
     root = ET.fromstring(xml_bytes)
     version = root.findtext("Version") or "?"
     genres_el = root.find("Genres")
@@ -135,7 +140,7 @@ def convert(xml_bytes, output_path):
     stations = list(stations_el if stations_el is not None else [])
     lines = [
         "#EXTM3U",
-        f"# V-Radio (akouradio.com) data.srg version {version}",
+        f"# {title} (akouradio.com) data.srg version {version}",
         "# Source: http://www.akouradio.com/update/data.srg",
     ]
     written = skipped = 0
@@ -150,6 +155,8 @@ def convert(xml_bytes, output_path):
         loc = locations.get(station.findtext("Location"), {})
         country = countries.get(loc.get("country", ""), {})
         iso = country.get("iso", "")
+        if country_iso and iso != country_iso:
+            continue
         logo = f"http://www.akouradio.com/StatImage/{sid}.png"
         attrs = f'tvg-id="vradio-{esc(sid)}" tvg-name="{esc(name)}" '
         if iso:
@@ -170,7 +177,8 @@ def convert(xml_bytes, output_path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", help="local data.srg (gzip) instead of downloading")
-    parser.add_argument("--output", default="radio_vradio.m3u")
+    parser.add_argument("--output", help="write only this one file instead of both playlists")
+    parser.add_argument("--country", help="ISO country code to keep, e.g. ID (with --output)")
     args = parser.parse_args()
 
     if args.input:
@@ -182,7 +190,12 @@ def main():
         xml_bytes = gzip.decompress(raw)
     except Exception as e:
         raise SystemExit(f"ERROR: data.srg is not valid gzip: {e}")
-    convert(xml_bytes, args.output)
+    if args.output:
+        convert(xml_bytes, args.output, country_iso=args.country)
+    else:
+        convert(xml_bytes, "radio_vradio.m3u")
+        convert(xml_bytes, "radio_vradio_indonesia.m3u",
+                country_iso="ID", title="V-Radio Indonesia")
 
 
 if __name__ == "__main__":
