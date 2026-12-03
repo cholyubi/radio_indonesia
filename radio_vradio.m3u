@@ -1,5 +1,5 @@
 #EXTM3U
-# V-Radio (akouradio.com) data.srg version 4967, generated 2026-12-03T03:10:13Z
+# V-Radio (akouradio.com) data.srg version 4967
 # Source: http://www.akouradio.com/update/data.srg
 #EXTINF:-1 tvg-id="vradio-1" tvg-name="RadioActive 91.3" tvg-country="GR" tvg-logo="http://www.akouradio.com/StatImage/1.png" group-title="Eclectic",RadioActive 91.3
 https://streamyourdream.org:8050/radioactive

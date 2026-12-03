@@ -22,7 +22,6 @@ import sys
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
 
 SRG_URLS = [
     "http://www.akouradio.com/update/data.srg",
@@ -134,12 +133,10 @@ def convert(xml_bytes, output_path):
 
     stations_el = root.find("Stations")
     stations = list(stations_el if stations_el is not None else [])
-    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     lines = [
         "#EXTM3U",
-        f"# V-Radio (akouradio.com) data.srg version {version}, "
-        f"generated {now}",
-        f"# Source: http://www.akouradio.com/update/data.srg",
+        f"# V-Radio (akouradio.com) data.srg version {version}",
+        "# Source: http://www.akouradio.com/update/data.srg",
     ]
     written = skipped = 0
     for station in stations:
