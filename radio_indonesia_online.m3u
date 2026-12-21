@@ -15,8 +15,6 @@ https://i.klikhost.com:8190/stream
 https://a2.siar.us/listen/24station/stream
 #EXTINF:-1, 80s Radio Hits
 https://stream.zeno.fm/wy1pbnedd3quv
-#EXTINF:-1, 87.7 FM Madama
-https://stream.rcast.net/70697
 #EXTINF:-1, 88.6 Rhema FM
 https://stream.rhemaradio.com/;
 #EXTINF:-1, 89.5 JIZ FM
@@ -89,8 +87,6 @@ https://stream.rcs.revma.com/ugpyzu9n5k3vv
 https://stream-ssl.arenastreaming.com:8006/autodj
 #EXTINF:-1, Arif Channel
 https://ig.idstreamer.com/listen/arif_channel/stream
-#EXTINF:-1, Aris FM
-http://scg.streamingmurah.com:8078/;
 #EXTINF:-1, Armada FM Ambon
 https://stream.zeno.fm/u5g9y3nmqtzvv
 #EXTINF:-1, Armada Radio Ambon
@@ -99,8 +95,6 @@ https://stream.zeno.fm/u5g9y3nmqtzvv
 https://a5.alhastream.com:4410/radio
 #EXTINF:-1, Asmaraku Radio
 https://void.idserverhost.com/8054/stream
-#EXTINF:-1, Attaqwa FM
-https://i.klikhost.com/8840/;
 #EXTINF:-1, AXR Jakarta
 https://jakartastream.axr.online/
 #EXTINF:-1, B Radio 95.6 FM
@@ -111,14 +105,10 @@ https://stream.zeno.fm/xsiam0etvftvv
 https://azuracast.suzananet.com/listen/bahtera_yudha_fm/radio
 #EXTINF:-1, Bahtera Yudha FM
 https://azuracast.suzananet.com/listen/bahtera_yudha_fm/radio
-#EXTINF:-1, Baiturrahman FM
-https://stream.radioalikhwan.com/listen/baiturrahman_fm_aceh/stream
 #EXTINF:-1, Bali Extreme Radio
 https://stream.zeno.fm/txs2a7vak5zuv
 #EXTINF:-1, Bali Niko Pratama
 https://stream.zeno.fm/0kvms47mq7zuv
-#EXTINF:-1, Bali United Media
-https://c1.siar.us:10690/stream
 #EXTINF:-1, Bangau 90 Radio
 https://a2.siar.us/listen/onair/radio.mp3
 #EXTINF:-1, BAS Radio Painan
@@ -155,12 +145,8 @@ https://mettaswara.com:8700/gospel
 https://mettaswara.com:8700/beyond_indo
 #EXTINF:-1, Beyond-Voice
 https://mettaswara.com:8700/beyond
-#EXTINF:-1, Bharabas FM
-https://cloudstream.klikhost.net/radio/8060/radio
 #EXTINF:-1, Bharata Radio
 https://c1.siar.us:8800/live
-#EXTINF:-1, BIL Radio
-https://stream.denger.in/
 #EXTINF:-1, Bintang FM INHU
 https://i.klikhost.com/8390/stream;
 #EXTINF:-1, BL Radio Solo
@@ -177,16 +163,12 @@ https://stream.zeno.fm/rfppsbagh8ruv
 https://i.klikhost.com/9136/stream;
 #EXTINF:-1, Bonas Radio
 https://bonas-radio.nailsstethic.com:8000/radio.mp3
-#EXTINF:-1, BOOS FM
-http://sv3.alhasmedia.com/radio/8320/radio
 #EXTINF:-1, Bozmewa
 https://stream.zeno.fm/m6xzoa3pihruv
 #EXTINF:-1, Braya Radio
 https://live.brayaradio.com/listen/brayaradio/stream
 #EXTINF:-1, BReakers Radio
 https://b.alhastream.com/listen/station_61/radio
-#EXTINF:-1, Brilian Radio 96 FM Lampung
-https://b.alhastream.com:5009/radio
 #EXTINF:-1, BSK Radio Network
 https://stream1.bskmedia.net/listen/bskradionetwork/bskradionetwork
 #EXTINF:-1, BT Radio
@@ -195,12 +177,8 @@ https://stream.zeno.fm/fq4zkbz9k5zuv
 https://a1.siar.us/radio/8450/radio.mp3
 #EXTINF:-1, BX Radio
 https://s7.alhastream.com:8220/radio
-#EXTINF:-1, C Radio Semarang
-https://mettaswara.com:8700/cradio
 #EXTINF:-1, Cakra Krisna
 https://radio.promediateknologi.id/cakrakrisna.ogg
-#EXTINF:-1, Camajaya FM
-https://ssg.streamingmurah.com:8078/;
 #EXTINF:-1, Campursari FM
 https://streaming.campursarifm.com/listen/campursari/campursari892
 #EXTINF:-1, Caruban FM
@@ -213,24 +191,20 @@ https://a1.siar.us/listen/radiocdbs/stream
 https://eradio.web.id/passfm
 #EXTINF:-1, Circle Radio
 https://stream.zeno.fm/4965b1aw868uv
-#EXTINF:-1, CitisFm Lhokseumawe
-https://streaming.citis.my.id/citisfm.mp3
 #EXTINF:-1, Citra Buana FM
 https://uk20freenew.listen2myradio.com/live.mp3?typeportmount=s1_26278_stream_561776948
-#EXTINF:-1, Citra FM
-http://svara-stream.radioddns.net:8900/citrafmmanado_mono
 #EXTINF:-1, Citra FM Lubuklinggau
 https://rise.citrafm.com/live
-#EXTINF:-1, Citra Radio 93,5
-http://live.citrafmradio.com:9882/;;
 #EXTINF:-1, City Radio Medan
 https://live.cityradio.id/cityradio.ogg
 #EXTINF:-1, Classy FM
 http://stream.classyfm.co.id:1034/stream.mp3
 #EXTINF:-1, CLASSY JingDian
 https://s1.gntr.net/listen/classyjingdian/jingdianLQ
-#EXTINF:-1, CLASSY NetRadio
-https://streaming.classynetradio.com/listen/classy_netradio_indonesia/classyHD
+#EXTINF:-1, Classy NetRadio
+https://streaming.classynetradio.com/radio/8000/classySD
+#EXTINF:-1, Classy Worship
+https://streaming.classynetradio.com/listen/classyworship/worshipLQ
 #EXTINF:-1, Cocojo Radio
 https://live.cocojoradio.com/listen/cocojoradio/cocojoradio
 #EXTINF:-1, Comfyradio
@@ -239,12 +213,12 @@ https://station.comfyradio.id/listen/comfyradio/radio.mp3
 http://scg.streamingmurah.com:8074/stream
 #EXTINF:-1, Crown Media Center Radio
 https://stream.crownmediacenter.my.id/listen/cmcradio/station2.aac
-#EXTINF:-1, D Radio 104.3 FM Jambi
-https://i.klikhost.com/8132/;
+#EXTINF:-1, D News Radio
+https://s3.alhastream.com:8110/radio
 #EXTINF:-1, D Radio Hits
 https://b.alhastream.com:5027/radio
-#EXTINF:-1, Dairi FM Cirebon
-https://svara-stream.radioddns.net/cirebon_dairifm1
+#EXTINF:-1, Dakta Radio
+http://175.103.48.4:9302/;
 #EXTINF:-1, Damu FM - Radio Dakwatul Musthofa
 https://stream.radiodakwahmustofa.com:8724/damu
 #EXTINF:-1, Davoice Radio
@@ -261,8 +235,6 @@ https://stream.rcs.revma.com/k02rmq48kxcwv
 https://stream-pd-bdg.dimasalfaridzi.my.id/delta
 #EXTINF:-1, Delta FM Makassar
 https://stream.radioalikhwan.com/listen/delta_fm_makassar/radio.mp3
-#EXTINF:-1, Dengerin Musik
-https://stream.denger.in/musik.mp3
 #EXTINF:-1, Desoe FM
 http://stream.pasopatiradio.com/desoefm
 #EXTINF:-1, DFM Radio Jakarta
@@ -283,8 +255,6 @@ https://a3.siar.us:8010/stream
 https://sc.habeproradionetindonesia.id:8012/discovery
 #EXTINF:-1, Distorsi Jiwa Radio
 https://a6.siar.us/listen/djr/stream
-#EXTINF:-1, Diva Radio
-https://a3.alhastream.com:1285/divaradio
 #EXTINF:-1, DJ Baru
 https://stream.zeno.fm/iwcyhq56nwiuv
 #EXTINF:-1, DJ FM Surabaya
@@ -293,24 +263,16 @@ https://svara-stream.radioddns.net/surabaya_djfm_
 https://stream.heartline.co.id:8443/djati_aceh
 #EXTINF:-1, DJFM
 https://svara-stream.radioddns.net/surabaya_djfm_
-#EXTINF:-1, DMI Radio (Dengerin Musik Indonesia)
-https://stream.denger.in/
-#EXTINF:-1, DNA FM BETA
-https://beta.dnafm.net/listen/beta/live
 #EXTINF:-1, DNA FM JEPARA
 https://sc.dnafm.net/listen/dnafm/live
 #EXTINF:-1, DNA FM JEPARA (Love Songs - 90s, 00s)
 https://sc.dnafm.net/listen/loves/live
-#EXTINF:-1, DNA FM KOPLO
-https://beta.dnafm.net/listen/koplo/live
 #EXTINF:-1, DNA FM LOVES
 https://sc.dnafm.net/listen/loves/live
 #EXTINF:-1, DNA FM POP INDONESIA
 https://sc.dnafm.net/listen/indo/live
 #EXTINF:-1, Doskici Radio
 https://stream.zeno.fm/q5sgqeijvoqtv
-#EXTINF:-1, Dradio Jambi
-https://i.klikhost.com/8132/;
 #EXTINF:-1, Duta FM Ambon
 https://asv.alhastream.com:1265/rdafm
 #EXTINF:-1, Duta Nusantara FM
@@ -319,6 +281,8 @@ https://a4.siar.us/radio/8310/radio.mp3
 https://a4.siar.us/radio/8310/radio.mp3
 #EXTINF:-1, EBS 105.9 FM
 https://azuracast.suzananet.com/listen/ebs_fm/radio
+#EXTINF:-1, El John FM
+http://103.28.149.117:8032/stream
 #EXTINF:-1, El John FM Pangkalpinang
 https://pu.klikhost.com/proxy/eljohn/stream
 #EXTINF:-1, El John Radio
@@ -327,10 +291,6 @@ https://pu.klikhost.com/proxy/eljohn/stream
 https://c1.siar.us:9130/live
 #EXTINF:-1, Elgangga FM
 https://b.alhastream.com:5140/radio
-#EXTINF:-1, Elshanda FM Indramayu
-https://streaming.elshandafm.com/live
-#EXTINF:-1, Elthree Radio
-https://eu1.fastcast4u.com/proxy/elthree?mp=/1
 #EXTINF:-1, Endless For Beacon Throwback
 https://stream.zeno.fm/xxkokxngupuvv
 #EXTINF:-1, Era FM UNJ
@@ -355,22 +315,18 @@ https://stream-ssl.arenastreaming.com:8002/fit_semarang
 https://i.klikhost.com/8236/stream
 #EXTINF:-1, Flamboyan FM BKL
 https://sc.habeproradionetindonesia.id:8012/flamboyan
-#EXTINF:-1, Fortuna FM Sukabumi
-https://svara-stream.radioddns.net/sukabumi_fortunafm
 #EXTINF:-1, Fourtyfive Radio
 https://a5.siar.us/listen/fourtyfiveradio/stream
 #EXTINF:-1, Free FM
 https://rocafmadrid.radioca.st/stream
 #EXTINF:-1, Gajahmada FM
 https://server.radioimeldafm.co.id/listen/gajahmadafm/gajahmadafm
-#EXTINF:-1, GBS FM
-https://s7.alhastream.com/radio/8090/radio
-#EXTINF:-1, GBS FM Banyuwangi
-http://s7.alhastream.com/radio/8090/radio
+#EXTINF:-1, Galaksi FM
+https://stream.pasopatiradio.com/galaksifm
+#EXTINF:-1, GCD FM Yogyakarta
+https://studio1.indostreamers.com:8014/stream/
 #EXTINF:-1, Ge FM Gabriel Madiun
 https://audiostreamserver.indonesiastreaming.com/gefm
-#EXTINF:-1, Gema Surya FM
-https://r5.siar.us:9420/mp3.mp3
 #EXTINF:-1, Gen 98.7 FM
 https://wz.mari.co.id:1936/noice_genfm/genfm/playlist.m3u8
 #EXTINF:-1, Gen Fm Jakarta
@@ -405,16 +361,14 @@ http://live.gpnradionet.id:9000/radioh
 https://pu.klikhost.com/proxy/gracealone/gracealone
 #EXTINF:-1, Gress FM
 https://a2.alhastream.com:4190/radio
+#EXTINF:-1, Grindulu FM
+https://grindulufm.globalnetwork.asia/grindulufm
 #EXTINF:-1, GS Radio Bali
 https://s7.alhastream.com/radio/8440/radio
-#EXTINF:-1, Guntur FM
-https://pu.klikhost.com/proxy/guntur/stream
 #EXTINF:-1, Gurindam FM
 https://sc.habeproradionetindonesia.id:8012/gurindam
 #EXTINF:-1, Hang 106 FM
 http://185.47.62.52:8000/stream/1/
-#EXTINF:-1, Hard Rock Fm Bali
-http://n04.radiojar.com/9k28wsbu5k8uv?rj-tok=AAABnnI3cWcAobOtA4uCSuet6w&rj-ttl=5
 #EXTINF:-1, Hard Rock Fm Bandung
 https://n08.radiojar.com/7csmg90fuqruv.mp3?1673348819=&rj-tok=AAABhZtmUCUAwkYyBBgriH-X9g&rj-ttl=5
 #EXTINF:-1, Harmoni FM
@@ -423,14 +377,12 @@ https://stream.heartline.co.id:8443/harmoni_takalar
 https://stream.zeno.fm/v31fgewws4zuv
 #EXTINF:-1, Harmoni Online Radio
 https://ssg.streamingmurah.com:8358/stream
-#EXTINF:-1, Hidayah FM
-https://radioislamindonesia.com/radiohidayah.mp3
+#EXTINF:-1, Hijrah FM 102.3
+https://icecast2.hijrahfm.com/hijrah1023fm.mp3
 #EXTINF:-1, Hits Memories
 https://stream.zeno.fm/wvq442iwm6ztv
 #EXTINF:-1, Hits Music Station
 https://stream.zeno.fm/kr0qkvdxpc4uv
-#EXTINF:-1, Hits Radio Kandangan
-https://live.amanditmedia.id/listen/hitsradio/live
 #EXTINF:-1, Hits Unikom Radio
 https://streaming.hitsunikomradio.com/
 #EXTINF:-1, Hits Unikom Radio 103.9 FM
@@ -441,8 +393,6 @@ https://play.bilitonesefm.com/listen/radiohitzfm/stream
 https://radio.homebrew.my.id/listen/homebrew-radio/radio.mp3
 #EXTINF:-1, HOT 93.2 FM
 https://wz.mari.co.id:1936/web_hotfm/hotfm/playlist.m3u8
-#EXTINF:-1, Hot Radio Serang
-https://ssg.streamingmurah.com:8004/stream
 #EXTINF:-1, I T I Center Radio
 https://stream.zeno.fm/bg2jhdtuzhwvv
 #EXTINF:-1, Iga Radio
@@ -461,8 +411,6 @@ https://s5.alhastream.com/radio/8030/radio
 https://s3.alhastream.com:8060/radio
 #EXTINF:-1, Inovatif Radio 100.2 FM
 https://sc.habeproradionetindonesia.id:8012/inovatif
-#EXTINF:-1, Insani FM
-https://ssg.streamingmurah.com:8330/stream
 #EXTINF:-1, Insania FM
 https://stream-sg1.galuhmedia.co.id/listen/insaniasumbawa/1011sumbawa
 #EXTINF:-1, Insania FM Banda Aceh
@@ -509,8 +457,6 @@ https://stream.radiojar.com/4ywdgup3bnzuv?isw_live=1785805913319
 https://stream.radiojar.com/seqmzfeu5k8uv?isw_live=1785805760785
 #EXTINF:-1, iSwara Medan
 https://stream.radiojar.com/hkuevehswk8uv?isw_live=1785805736368
-#EXTINF:-1, iSwara Palembang
-https://stream.radiojar.com/qv4muvhswk8uv?isw_live=1785805871016
 #EXTINF:-1, iSwara Semarang
 https://stream.radiojar.com/fr9zqhv80k8uv?isw_live=1785805786520
 #EXTINF:-1, iSwara Surabaya
@@ -521,10 +467,6 @@ https://stream.zeno.fm/u8fk7pgds8quv
 https://stream.zeno.fm/q3mskdkgg6quv
 #EXTINF:-1, Jak 101 FM
 https://wz.mari.co.id:1936/web_jakfm/jakfm/playlist.m3u8
-#EXTINF:-1, Japanese Music ID
-https://stream.japanesemusicid.com/1/;
-#EXTINF:-1, JapaneseMusicID
-https://stream.japanesemusicid.com/live/1/;
 #EXTINF:-1, Jateng Radio
 https://stream.jatengradio.jatengprov.go.id/listen/jateng_radio/radio.mp3
 #EXTINF:-1, JC Radio
@@ -541,6 +483,8 @@ https://s2.kroyamedia.zone.id:8022/stream
 https://stream.zeno.fm/fvjfd8wlch9uv
 #EXTINF:-1, K Radio Jember
 https://stream-eu-nc.arenastreaming.com:6186/stream
+#EXTINF:-1, K-Lite FM Bandung
+https://svara-stream.radioddns.net/bandung_klitefm_acc
 #EXTINF:-1, K-pop Radio
 https://stream.zeno.fm/aebyki1euhmvv
 #EXTINF:-1, K2 - 911 FM
@@ -551,14 +495,12 @@ https://stream01-ssl.arenastreaming.com:8057/stream
 https://i.klikhost.com/8190/stream
 #EXTINF:-1, Kard Radio
 https://stream.zeno.fm/38bvpz8xzp8uv
-#EXTINF:-1, KARMILA FM 107.9
-https://r8.siar.us:8030/karmilafm
 #EXTINF:-1, Kartini Radio
 https://stream.zeno.fm/q6lypb4jdm4uv
 #EXTINF:-1, KeiLove FM
 https://s3.alhastream.com:8440/keilove
-#EXTINF:-1, Kharisma FM
-http://stream.kharismafm.com:9550/kharismafm
+#EXTINF:-1, Khanza
+http://i.klikhost.net:8068/;
 #EXTINF:-1, Kharisma FM Lampung
 https://azura2.primastream.com:8020/radio.mp3
 #EXTINF:-1, Kiara Radio
@@ -569,24 +511,6 @@ https://stream.radiokis.id/kisfm2
 https://live.kisifm.com/listen/kisifm/kisifm
 #EXTINF:-1, Kiss FM 962
 https://i.klikhost.com/8894/;
-#EXTINF:-1, KLCBS
-https://streaming.klcbsofficial.com/listen/klcbs/klcbs
-#EXTINF:-1, KLCBS Beyond
-https://streaming.klcbs.id/listen/beyond/klcbs-beyond
-#EXTINF:-1, KLCBS Fresh
-https://streaming.klcbs.id/listen/fresh/klcbs-fresh
-#EXTINF:-1, KLCBS Fusion
-https://streaming.klcbs.id/listen/fusion/klcbs-fusion
-#EXTINF:-1, KLCBS Jazzical
-https://streaming.klcbs.id/listen/jazzical/klcbs-jazzical
-#EXTINF:-1, KLCBS New Age
-https://streaming.klcbs.id/listen/newage/klcbs-newage
-#EXTINF:-1, KLCBS Standard
-https://streaming.klcbs.id/listen/standard/klcbs-standard
-#EXTINF:-1, KLCBS Tropical
-https://streaming.klcbs.id/listen/tropical/klcbs-tropical
-#EXTINF:-1, KLCBS World Music
-https://streaming.klcbs.id/listen/worldmusic/klcbs-worldmusic
 #EXTINF:-1, Klik FM Surabaya
 https://s3.alhastream.com:3210/radio
 #EXTINF:-1, Klikhost Radio
@@ -595,10 +519,6 @@ https://pu.klikhost.com/proxy/klikhost/autodj
 https://stream.rcast.net/258713
 #EXTINF:-1, Kota FM
 https://svara-stream.radioddns.net/surabaya_kotafm_
-#EXTINF:-1, Kota FM Bojonegoro
-https://svara-stream.radioddns.net/bojonegoro_kotafm_
-#EXTINF:-1, Kotafm Bojonegoro
-https://svara-stream.radioddns.net/bojonegoro_kotafm_
 #EXTINF:-1, KRADIO HSS
 https://live.kradionews.com/listen/kradio/stream
 #EXTINF:-1, KUTA Radio 106 FM
@@ -617,8 +537,6 @@ https://stream.zeno.fm/kywxqrigo6qtv
 https://a12.siar.us/listen/lcbsradio/stream
 #EXTINF:-1, Like FM Batam
 https://a12.siar.us/listen/likefm/stream
-#EXTINF:-1, Lipsaudio
-http://45.64.97.82:8230/;
 #EXTINF:-1, Loker Musik Radio Indonesia
 https://stream.lokermusik.com/listen/lokermusik/lokermusik
 #EXTINF:-1, LPPL Langkisau FM
@@ -633,8 +551,6 @@ https://c4.siar.us/proxy/mradio/stream?_=1
 https://a7.alhastream.com/listen/station_79/radioumj
 #EXTINF:-1, M-StreamRadio
 https://stream.zeno.fm/itrewiw6dvbuv
-#EXTINF:-1, Maestro FM
-https://maestro.skyline.net.id/radio.maestro
 #EXTINF:-1, Mahakam Radio
 https://i.klikhost.com/8010/stream
 #EXTINF:-1, Mandala Muda Radio
@@ -645,8 +561,6 @@ https://stream.mandalikafmlombok.com/
 https://stream01-ssl.arenastreaming.com:8043/stream
 #EXTINF:-1, Mas FM Kebumen
 https://s3.alhastream.com:8440/masfm
-#EXTINF:-1, Master FM
-https://ssg.streamingmurah.com:8388/stream
 #EXTINF:-1, Mataram Radio City
 https://a12.siar.us/listen/mataramraydionet/stream
 #EXTINF:-1, Mayangkara FM
@@ -669,12 +583,6 @@ https://server.adyadigitalteknologi.com:8010/5/;
 https://server.adyadigitalteknologi.com:8010/2/
 #EXTINF:-1, Megaswara Sukabumi
 https://server.adyadigitalteknologi.com:8010/3
-#EXTINF:-1, Memora FM
-https://i.klikhost.com:9044/stream
-#EXTINF:-1, Menara FM
-https://c1.siar.us:10280/menarafmbali
-#EXTINF:-1, Mercury FM
-https://svara-stream.radioddns.net/surabaya_mercuryfm-aac
 #EXTINF:-1, Merdeka 106.7 FM
 https://azuracast.suzananet.com/listen/merdeka_fm/radio
 #EXTINF:-1, Merdeka FM
@@ -729,6 +637,8 @@ https://mettaswara.com:8700/theone
 https://s1.gntr.net/listen/mgtradio/mgtradio
 #EXTINF:-1, MIC ( Musik Information Channel )
 https://mic.siar.us/mic/live/playlist.m3u8
+#EXTINF:-1, MILVY Media
+https://stream.zeno.fm/g3053z20fkhvv
 #EXTINF:-1, Mixradioabe Jakarta
 https://stream.zeno.fm/gfav5dxuenzuv
 #EXTINF:-1, MMTC Radio
@@ -751,8 +661,8 @@ https://stream.zeno.fm/8dq1zap87ehvv
 https://c2.siar.us/radio/8120/live
 #EXTINF:-1, Munston Radio Indonesia
 https://c1.alhastream.com:4240/radio
-#EXTINF:-1, N Radio
-https://s3.alhastream.com:3200/radio
+#EXTINF:-1, Music City Digicast
+http://sci.streamingmurah.com:8003/stream
 #EXTINF:-1, Nadapa Digital - PRO1 Dangdut
 https://ssg.streamingmurah.com:8116/stream/;
 #EXTINF:-1, Nadapa Digital - PRO2 Anak Muda
@@ -775,14 +685,10 @@ http://45.64.97.82:8218/;
 http://45.64.97.82:8206/;
 #EXTINF:-1, NADAPA DIGITAL YOGYAKARTA
 http://45.64.97.82:8204/;
-#EXTINF:-1, NBS FM Sukabumi
-https://svara-stream.radioddns.net/sukabumi_nbsfm
 #EXTINF:-1, NET Radio Indonesia
-https://a3.siar.us/listen/net/Radio
+https://a3.siar.us/listen/net/Radio?1749105836234
 #EXTINF:-1, NG Radio
 https://ssg.streamingmurah.com:8322/stream
-#EXTINF:-1, Nikoya FM
-https://a2.siar.us/listen/nikoyafm/live
 #EXTINF:-1, Ninetysix Radio
 https://c4.siar.us:8950/stream
 #EXTINF:-1, Ninetysix Radio Asia Pop 40
@@ -807,8 +713,6 @@ https://i.klikhost.com/7162/;
 https://radio-nuansagiri.ddns.net/stream
 #EXTINF:-1, NUSA FM
 https://stream.zeno.fm/n5tergcf4v8uv
-#EXTINF:-1, O'Nine 93 FM
-https://ssg.streamingmurah.com:8086/stream
 #EXTINF:-1, Ofa Radio 101.5 FM
 https://stream.ofaradio.com/listen/ofa_radio_(stream)/radio.mp3
 #EXTINF:-1, OKTAP Radio
@@ -817,8 +721,6 @@ https://s7.crownmediacenter.my.id/listen/oktap_radio/radio.mp3
 https://stream.zeno.fm/5zr3znh3f3quv
 #EXTINF:-1, Omega Jakarta radio abe
 https://stream.zeno.fm/877r9ehad3quv
-#EXTINF:-1, ONIX RADIO
-https://pu.klikhost.com/proxy/onixradio/stream
 #EXTINF:-1, Orban FM Palembang
 https://a12.siar.us/listen/orbanfm/stream
 #EXTINF:-1, OZ Radio Bandung
@@ -839,6 +741,8 @@ https://usa3.fastcast4u.com/proxy/pandumusikradio?mp=/1
 https://live.papejafm.co.id/papejafm
 #EXTINF:-1, Paradise FM
 https://stream2.cnmns.net/paradisefm-mp3
+#EXTINF:-1, Paramount FM
+https://stream.pasopatiradio.com/paramountfm
 #EXTINF:-1, Paramuda FM
 https://i.klikhost.com/8332/;
 #EXTINF:-1, Pas FM
@@ -851,32 +755,24 @@ https://i.klikhost.com/8248/;
 https://eradio.web.id/passfm
 #EXTINF:-1, Pass FM Katapang Bandung
 https://stream.zeno.fm/txefvhqnh48uv
-#EXTINF:-1, Passopati FM
-https://free.rcast.net/1005274
 #EXTINF:-1, Peace Radio 102.4 FM
 https://svara-stream.radioddns.net/ciamis_pissfm_stereo
 #EXTINF:-1, Pesona FM
 https://c4.siar.us:8126/stream
 #EXTINF:-1, Petra FM
 https://petrafmjogja.ddns.net:8888/stream.aac
-#EXTINF:-1, Phoenix Radio Bali
-https://live.phoenixradiobali.com:8250/phoenixradio
-#EXTINF:-1, Pinguin Radio Bali
-https://live.radiopinguinfm.com:8350/;stream.mp3
 #EXTINF:-1, Piss Radio
 https://svara-stream.radioddns.net/ciamis_pissfm_stereo
-#EXTINF:-1, Play FM
-http://66.96.237.109:8000/
-#EXTINF:-1, Poliyama Top FM
-https://live4.rs3fm.com:8001/poliyama
 #EXTINF:-1, Pop FM
 https://i.klikhost.com/8272/stream
-#EXTINF:-1, PR FM
-https://sx.alhastream.com:8280/prfm
+#EXTINF:-1, Pradya Suara FM
+http://pu.klikhost.com:8012/stream
 #EXTINF:-1, Prambors FM
 https://stream.rcs.revma.com/h77wwp48kxcwv
 #EXTINF:-1, Prambors Radio
 https://n08-us.rcs.revma.com/h77wwp48kxcwv?rj-ttl=5&rj-tok=AAABn9o0MWMAH04hN4XBGYETuA&city=Tarakan
+#EXTINF:-1, Prameswara FM
+https://radiocast.my.id/proxy/prameswarafm/stream
 #EXTINF:-1, Pratama FM
 https://stream.zeno.fm/z33jrsdozu7tv
 #EXTINF:-1, Prima Radio Surabaya
@@ -893,8 +789,6 @@ https://a4.siar.us/listen/psbradio/radio.mp3
 https://ssg.streamingmurah.com:8040/stream
 #EXTINF:-1, Purbasora FM
 https://s5.alhastream.com:8050/radio
-#EXTINF:-1, Purbowangi FM Gombong
-http://u.klikhost.com:7130/;stream.mp3
 #EXTINF:-1, Qur&#39;an Radio Oku Selatan
 https://stream.zeno.fm/srkz7uyhxmwuv
 #EXTINF:-1, R-lisa FM Jepara
@@ -927,14 +821,10 @@ https://sv5.alhastream.com:4410/radio
 https://radioma.my.id/proxy/alilmumadura/stream/;
 #EXTINF:-1, Radio Al-Fatah Trangkil Temboro
 https://i.klikhost.com/8228/;
-#EXTINF:-1, Radio Al-Hikmah FM
-https://icecast.surau.tv/alhikmah
 #EXTINF:-1, Radio Ampel Denta
 https://a7.alhastream.com/listen/station_41/radio
 #EXTINF:-1, Radio ANDIKA
 http://andikafm.onlivestreaming.net:1057/stream
-#EXTINF:-1, Radio Andika 91,7 FM Luwuk
-https://c1.alhastream.com:8970/andikafm
 #EXTINF:-1, Radio Angkasa Biru - BSK Radio Network
 https://stream1.bskmedia.net/listen/jaringan_lampung/angkasabiru
 #EXTINF:-1, Radio Angkasa Biru 89.9 Fm - BSK Radio Network
@@ -949,10 +839,10 @@ https://sc.habeproradionetindonesia.id:8012/arieftx
 https://a1.siar.us:8170/stream
 #EXTINF:-1, Radio Armi FM
 https://b.alhastream.com:5109/autodj
-#EXTINF:-1, Radio Arrisalah FM
-https://pu.klikhost.com/proxy/dasa/stream
 #EXTINF:-1, Radio Asa FM
 https://stream.zeno.fm/2x8c8cnq2zhvv
+#EXTINF:-1, Radio Aswaja FM
+https://a3.alhastream.com:5046/radio
 #EXTINF:-1, Radio At-Tauhid – Bandung
 https://radiosunnah.web.id/listen/at-tauhid/on-air
 #EXTINF:-1, Radio Azam FM
@@ -966,15 +856,11 @@ https://radiosunnah.web.id/listen/on-air/live
 #EXTINF:-1, Radio Badratun FM
 https://stream.badratunmedia.id/radio/badratunfm
 #EXTINF:-1, Radio Bahana FM
-https://c3.siar.us/proxy/bahanafm/stream
+https://radiocast.my.id/proxy/bahanafm/live
 #EXTINF:-1, Radio Baiturrahman Ridge Camp
 https://s7.alhastream.com:8290/radio
 #EXTINF:-1, Radio Banjarbaru
 https://b.alhastream.com:5037//radio
-#EXTINF:-1, Radio Bantul 89.10 FM
-https://stream.swadesifm.com/radio/8130/radio.mp3
-#EXTINF:-1, Radio Bass FM
-https://svara-stream.radioddns.net/bojonegoro_bassfm_
 #EXTINF:-1, Radio BE 107 FM
 https://c3.siar.us/proxy/befm/stream
 #EXTINF:-1, Radio Beoli FM
@@ -985,22 +871,16 @@ https://bercahayafm.my.id/listen/stream/live
 https://i.klikhost.com/9030/stream
 #EXTINF:-1, Radio BFM 104.6
 https://play.bilitonesefm.com/listen/radiobfm/stream
-#EXTINF:-1, Radio Bhasa FM
-https://c1.siar.us:10888/stream
 #EXTINF:-1, Radio Binamas FM
 https://s3.alhastream.com:8420/radio
 #EXTINF:-1, Radio Bintang Sembilan
 https://stream.zeno.fm/43tp0g1kga0uv
-#EXTINF:-1, Radio Bintang Tenggara
-https://sv.stri.my.id/listen/radio_bintang_tenggara_2.0/rbtfm
-#EXTINF:-1, Radio Boss FM
-https://a7.siar.us/listen/radiobossfm/stream
+#EXTINF:-1, Radio Boswin FM
+https://stream.pasopatiradio.com/boswinfm
 #EXTINF:-1, Radio Bravo 93.3 Fm - Bsk Radio Network
 https://stream1.bskmedia.net/listen/jaringan_lampung/bravo
 #EXTINF:-1, Radio Bravo FM 96.1 Kebumen
 https://stream.swadesifm.com/radio/8090/radio.mp3
-#EXTINF:-1, Radio Buana Asri Sragen
-https://stream-eu-nc.arenastreaming.com:6477/stream
 #EXTINF:-1, Radio Budi Luhur
 https://c2.siar.us/listen/radiobudiluhur/stream
 #EXTINF:-1, Radio Cahayu FM
@@ -1009,26 +889,18 @@ https://c4.siar.us:8099/live
 https://n22-eu.rcs.revma.com/chuzgcqd6k3vv
 #EXTINF:-1, Radio Cas FM
 https://a3.siar.us:8340/stream
-#EXTINF:-1, Radio CBB
-https://stream01-ssl.arenastreaming.com:8056/live
 #EXTINF:-1, Radio Cempala Kuneng Aceh Timur (LPPL Radio Swara Cempala Kuneng)
 https://sv7.alhastream.com:8150/radio
 #EXTINF:-1, Radio Charis Kwarasan
 https://srv1.streamcast.my.id/listen/radio_charis_kwarasan/radio.mp3
-#EXTINF:-1, Radio Citra Solok
-https://stream.rcast.net/244996
 #EXTINF:-1, Radio City Guide FM
-https://i.klikhost.com/8230/stream
+https://cityguide911fm.com/radio/audio.mp3
 #EXTINF:-1, Radio CMN
 https://stream.coolkas.com/radio/8160/radiocmn
-#EXTINF:-1, Radio CWS FM
-https://ssg.streamingmurah.com:8342/stream
 #EXTINF:-1, Radio Daarul Arqom
 https://radioma.my.id/proxy/daarularqom/stream/;
 #EXTINF:-1, Radio Dahlia
 https://svara-stream.radioddns.net/bandung_dahliafm
-#EXTINF:-1, Radio Dakwah Syariah (RDS FM)
-https://audiostreamserver.indonesiastreaming.com/rdsfm
 #EXTINF:-1, Radio Dangdut Indonesia RDI FM 91.8
 https://svara-stream.radioddns.net/semarang_rdifm
 #EXTINF:-1, Radio Dangdut Indonesia RDI FM 97.1 FM Jakarta
@@ -1037,16 +909,12 @@ http://8.215.206.157:8004/stream?type=http&nocache=1742
 https://svara-stream.radioddns.net/semarang_rdifm
 #EXTINF:-1, Radio Darul Hikam
 https://stream.zeno.fm/aqthwogyblxvv
-#EXTINF:-1, Radio dBs
-http://i.klikhost.net:8612/;stream.mp3
 #EXTINF:-1, Radio DC Four FM
 https://i.klikhost.com/8180/stream
 #EXTINF:-1, Radio DEI FM
 https://icecast.surau.tv/deifm
 #EXTINF:-1, Radio Del FM
 https://pu.klikhost.com/proxy/delfm/stream
-#EXTINF:-1, Radio Diah Rosanti
-https://i.klikhost.com/8646/;
 #EXTINF:-1, Radio Dirgantara Bali
 https://a13.siar.us/listen/dirgantarabali/stream
 #EXTINF:-1, Radio Diva Nusantara
@@ -1067,12 +935,8 @@ https://stream-ssl.arenastreaming.com:8005/bandung
 https://stream-ssl.arenastreaming.com:8035/medan
 #EXTINF:-1, Radio Elshinta Palembang
 https://stream-ssl.arenastreaming.com:8015/palembang
-#EXTINF:-1, Radio Elshinta Semarang
-https://stream-ssl.arenastreaming.com:8025/semarang
 #EXTINF:-1, Radio Elshinta Surabaya
 https://stream-ssl.arenastreaming.com:8030/surabaya
-#EXTINF:-1, Radio ELSI FM
-https://c3.siar.us:10310/live
 #EXTINF:-1, Radio Endenauli
 https://live.gbibrahrang.com:8000/stream?type=http
 #EXTINF:-1, Radio Etawa 94.8 Fm - BSK Radio Network
@@ -1093,12 +957,12 @@ http://27.50.19.173:9000/gaulfm
 https://stream.zeno.fm/xe4lluhteyltv
 #EXTINF:-1, RADIO GEMA ETNIK
 https://stream.zeno.fm/e13km7azly0vv
-#EXTINF:-1, Radio Gema Sonata
-https://i.klikhost.com/8836/;radio.mp3
 #EXTINF:-1, Radio Gemas Rasisonia
 https://a7.alhastream.com:4090/radio
 #EXTINF:-1, Radio Gembira Raya Jaya
 http://ns3.indonesiastreaming.com:8000/grj1043fm
+#EXTINF:-1, Radio Genta Bali
+http://stream.werdimedia.com:8200/stream/
 #EXTINF:-1, Radio Gentara
 https://s1.gntr.net/radio/8080/gentara128
 #EXTINF:-1, Radio Gita FM
@@ -1111,10 +975,6 @@ https://pu.klikhost.com/proxy/gracealone/gracealone
 http://198.27.75.120:8234/stream
 #EXTINF:-1, Radio GWP
 https://i.klikhost.com:8232/stream
-#EXTINF:-1, Radio Heartline Bali
-https://stream.heartline.co.id:8443/heartline_bali
-#EXTINF:-1, Radio Heartline Lampung
-https://stream.heartline.co.id:8443/heartline_lampung
 #EXTINF:-1, Radio Heartline Samarinda
 https://stream.heartline.co.id:8443/heartline_samarinda
 #EXTINF:-1, Radio Heartline Tangerang
@@ -1131,6 +991,8 @@ https://server.radioimeldafm.co.id/listen/imeldafm/imeldafm
 https://radioindahsiar.com/wp-content/plugins/indahsiar-footer-ecg-polished-settings/proxy.php?mode=stream
 #EXTINF:-1, Radio Indonesia Sehat UP
 https://i.klikhost.com/7051/stream
+#EXTINF:-1, Radio iniislam.net
+http://radioonline.iniislam.net:9978/stream
 #EXTINF:-1, Radio Islam Timika
 https://radioma.my.id/proxy/islamtimika/stream/
 #EXTINF:-1, Radio Istana FM
@@ -1145,36 +1007,30 @@ https://stream2.jejestreaming.com:8038/stream
 https://sc.habeproradionetindonesia.id:8012/jaya
 #EXTINF:-1, RADIO JENG SRI FM 107.2
 https://c4.siar.us:8083/stream
-#EXTINF:-1, Radio Jezz FM
-https://s3.alhastream.com:3210/jezzfm
 #EXTINF:-1, Radio JFM
 https://a7.alhastream.com:4190/radio
 #EXTINF:-1, Radio JIZ FM Jogja
 https://pu.klikhost.com/proxy/jizfm/stream
 #EXTINF:-1, Radio Jreng
 https://secure.streaming.id:8888/radiojreng.aac
+#EXTINF:-1, Radio K-Lite FM
+https://svara-stream.radioddns.net/bandung_klitefm_acc
 #EXTINF:-1, Radio Kabar Center
 https://stream.zeno.fm/ldxwql35iietv
 #EXTINF:-1, Radio KAJ
 https://c1.siar.us/radio/8050/radio.mp3
 #EXTINF:-1, Radio Kardopa
 https://i.klikhost.com/8602/;stream.mp3
-#EXTINF:-1, Radio Karimata FM
-http://s3.alhastream.com:8440/karimatafm
 #EXTINF:-1, Radio Kasih
 https://hello.citrus3.com:2020/stream/radiokasih
 #EXTINF:-1, Radio Kasih Karunia
 https://a3.alhastream.com/listen/station_54/radio
-#EXTINF:-1, Radio Katolikana
-https://ssg.streamingmurah.com:8254/;stream.mp3
 #EXTINF:-1, Radio Kayubura
 https://uk20freenew.listen2myradio.com/live.mp3?typeportmount=s1_15179_stream_503699099;
 #EXTINF:-1, Radio Kelana Batam
 https://a3.alhastream.com/listen/station_81/radio
 #EXTINF:-1, Radio Kembang Sore
 https://ssg.streamingmurah.com:8130/stream
-#EXTINF:-1, Radio Kiis Fm
-https://ssg.streamingmurah.com:8052/;
 #EXTINF:-1, Radio KIM TANGGUH MENTAOS
 https://sv.rti.my.id:8040/radio.mp3
 #EXTINF:-1, Radio Kita FM
@@ -1187,6 +1043,8 @@ https://stream.zeno.fm/zmbfspmryyhvv
 http://stream.pasopatiradio.com/kosfm
 #EXTINF:-1, Radio Kosmonita
 https://b.alhastream.com:5052/radio
+#EXTINF:-1, Radio Kota Batik Pekalongan
+https://studio1.indostreamers.com:8010/stream/1/
 #EXTINF:-1, Radio Kotaperak
 https://server.adyadigitalteknologi.com:8010/8/;
 #EXTINF:-1, Radio KPI Project IAIN Ternate
@@ -1201,16 +1059,12 @@ https://i.klikhost.com/7051/;stream
 http://s10.voscast.com:8264/;
 #EXTINF:-1, Radio Losta FM Blitar
 https://stream.zeno.fm/h1x95a3ahfhvv
-#EXTINF:-1, Radio Love Jogja
-https://ssg.streamingmurah.com:8143/stream
 #EXTINF:-1, Radio LUR
 https://stream.zeno.fm/7ykrfcokte4tv
-#EXTINF:-1, Radio M Martrapura
-https://live.amanditmedia.id/listen/radiom/radiom
 #EXTINF:-1, Radio Madani FM
 https://stream.zeno.fm/fywqozgacksuv
-#EXTINF:-1, Radio Majidinspirasi
-https://sc.habeproradionetindonesia.id:8012/stdjogja01
+#EXTINF:-1, Radio Magelang FM
+http://202.65.114.229:9952/;
 #EXTINF:-1, Radio Manggarai 88 FM
 https://radiomanggarai88.online/listen/rm88/radio.mp3
 #EXTINF:-1, Radio Manggarai FM
@@ -1227,6 +1081,8 @@ https://dreamsiteradiocp2.com/proxy/rmindonesia2?mp=/stream
 https://dreamsiteradiocp2.com/proxy/rmindonesia2?mp=/stream
 #EXTINF:-1, Radio Mas FM
 https://svara-stream.radioddns.net/malang_masfm_
+#EXTINF:-1, Radio Masjid Oman Al Makmur
+https://s5.alhastream.com:8320/radio
 #EXTINF:-1, Radio Maskara 106.7 FM (AUDIO HD) BSK Radio Network
 https://stream1.bskmedia.net/listen/jaringan_lampung/maskara
 #EXTINF:-1, Radio Maya FM
@@ -1267,18 +1123,10 @@ https://stream.zeno.fm/flrgskcjb1dvv
 https://stream.zeno.fm/vfckq3qrt5quv
 #EXTINF:-1, Radio Muslim Jogja
 https://streaming.radiomuslim.com/;stream/1
-#EXTINF:-1, Radio Mutiara Qur&#39;an
-https://radioislamindonesia.com/mutiaraquran.mp3
-#EXTINF:-1, Radio Mutiara Qur'an
-https://radioislamindonesia.com/mutiaraquran.mp3
 #EXTINF:-1, Radio Naila FM Kalapanunggal
 https://uk25freenew.listen2myradio.com/live.mp3?typeportmount=ice_3576_stream_172382943
 #EXTINF:-1, Radio Netra Wangi streaming
 https://stream.zeno.fm/g9rcovq0pontv
-#EXTINF:-1, Radio Nirwana
-https://live.amanditmedia.id/listen/nirwana_pelaihari/radio
-#EXTINF:-1, Radio Nirwana Tanjung
-https://live.amanditmedia.id/listen/nirwana_tanjung/radio
 #EXTINF:-1, Radio Nuansa Giri
 https://radio-nuansagiri.ddns.net/stream
 #EXTINF:-1, Radio Nusa
@@ -1305,8 +1153,6 @@ https://streaming.radiopatria.net/radio/8000/patria
 https://stream.zeno.fm/km6olzbpypetv
 #EXTINF:-1, Radio Peduli Parepare 96.9 FM
 https://stream.zeno.fm/km6olzbpypetv
-#EXTINF:-1, Radio Pelita Kasih
-https://streaming.classynetradio.com:8040/rpkfm
 #EXTINF:-1, Radio Pensiunan
 https://wms.klikhost.com:2020/stream/radiopensiunan
 #EXTINF:-1, Radio Percikan Iman
@@ -1315,18 +1161,12 @@ https://s5.alhastream.com/radio/8030/radio
 https://a2.siar.us/listen/persada936_fm/radio.mp3
 #EXTINF:-1, Radio Pitaloka FM
 http://stream.pasopatiradio.com/pitaloka
-#EXTINF:-1, Radio Pragaan Station
-https://a3.alhastream.com:1290/pragaan
 #EXTINF:-1, Radio Prima
 https://stream.zeno.fm/crhsl6wkskpuv
-#EXTINF:-1, Radio Prima Bangka
-https://mediacp-sg2.arenastreaming.com:8000/stream
 #EXTINF:-1, Radio Pro Streaming
 https://stream.zeno.fm/erxpenektlavv
 #EXTINF:-1, Radio Pusaka Fm
 https://stream.zeno.fm/ylfnrg5acnuvv
-#EXTINF:-1, Radio Rama Blitar
-http://i.klikhost.com:8846/;stream.mp3
 #EXTINF:-1, Radio Ranau Oku Selatan
 https://stream.zeno.fm/a9cuu7xkg5zuv
 #EXTINF:-1, Radio Rasil (Radio Silaturahim)
@@ -1343,8 +1183,6 @@ https://stream.zeno.fm/nuhda9xayrbtv
 https://live.rhemaradio.com/;&type=mp3
 #EXTINF:-1, Radio Rhema Surgawi
 https://sx.crownmediacenter.my.id/listen/radio_rhema_surgawi/radio.aac
-#EXTINF:-1, Radio Robbani FM
-https://c2.siar.us/listen/robbani/live
 #EXTINF:-1, Radio Rodja
 https://cast5.asurahosting.com/proxy/dikman/stream
 #EXTINF:-1, Radio Rodja Bandung FM
@@ -1353,6 +1191,8 @@ https://radioislamindonesia.com/rodja-bandung.mp3
 https://cast5.asurahosting.com/proxy/dikman/stream
 #EXTINF:-1, Radio Rona MKB
 https://void.idserverhost.com/8036/stream
+#EXTINF:-1, Radio Ronggohadi
+https://radiocast.my.id/proxy/ronggohadifm/stream
 #EXTINF:-1, Radio SAH FM
 https://b.alhastream.com:5057/radio
 #EXTINF:-1, Radio Salafy Bandung
@@ -1399,8 +1239,6 @@ https://volcano.out.airtime.pro/volcano_a
 https://stream1.bskmedia.net/listen/jaringan_lampung/sgp
 #EXTINF:-1, Radio SGP 97.8 FM (Audio HD) BSK Radio Network
 https://stream1.bskmedia.net/listen/jaringan_lampung/sgp
-#EXTINF:-1, Radio Shahabat Muslim 107.7 FM Tegal
-https://icecast.surau.tv/radioshahabat
 #EXTINF:-1, Radio Si FM
 http://i.klikhost.com/8184/stream
 #EXTINF:-1, Radio Simpati FM
@@ -1411,64 +1249,46 @@ https://uk5freenew.listen2myradio.com/live.mp3?typeportmount=s1_14003_stream_791
 http://i.klikhost.com:9014/;
 #EXTINF:-1, Radio SKS Malang
 http://i.klikhost.com:8626/;
-#EXTINF:-1, Radio Sonora Bangka
-https://mediacp-sg2.arenastreaming.com:8006/stream
 #EXTINF:-1, Radio Sritanjung FM
 https://a3.alhastream.com:5115/radio
-#EXTINF:-1, Radio Star
-https://live.amanditmedia.id/listen/starfm/radio
-#EXTINF:-1, Radio Star Tulungagung
-https://stream.zeno.fm/14hdkmi9gcqtv
 #EXTINF:-1, Radio Suara Al Khair 92.7 FM
 http://a3.alhastream.com/listen/station_80/radio
 #EXTINF:-1, Radio Suara Al-Iman 846 AM
 https://radioislamindonesia.com/aliman.mp3?_=1
 #EXTINF:-1, Radio Suara At Taqwa
 https://s5.alhastream.com:8420/radio
-#EXTINF:-1, Radio Suara Banjar
-https://streamrsb.banjarkab.go.id/stream.ogg
 #EXTINF:-1, Radio Suara Banyuwangi FM
 https://a7.alhastream.com:5423/radio.mp3
 #EXTINF:-1, Radio Suara Indah 92.1 FM
 https://suaraindahfm.com:8443/live
-#EXTINF:-1, Radio Suara Kasih Kupang
-https://i.klikhost.com/8212/;
 #EXTINF:-1, Radio Suara Kota 101.7 FM
 https://s7.alhastream.com/radio/8450/radio
 #EXTINF:-1, Radio Suara Kota Probolinggo 101.7 FM
 https://s7.alhastream.com/radio/8450/radio
-#EXTINF:-1, Radio Suara Kudus FM
-https://r2.siar.us:8700/suarakudus
 #EXTINF:-1, Radio Suara Kupang FM
 https://ssg.streamingmurah.com:8042/;
 #EXTINF:-1, Radio Suara Madiun
 https://play-93fm.madiunkota.go.id/live
 #EXTINF:-1, Radio Suara Mahanaim
 https://ssg.streamingmurah.com:8418/stream
-#EXTINF:-1, Radio Suara Mesuji
-http://82.145.41.50:23190/;;
 #EXTINF:-1, Radio Suara Muslim
 https://pu.klikhost.com/proxy/suaramuslim/stream
 #EXTINF:-1, Radio Suara Muslim Surabaya
 https://pu.klikhost.com/proxy/suaramuslim/stream?1758728001011
 #EXTINF:-1, Radio Suara Padodohi FM Luwuk Banggai
 https://i.klikhost.com/8050/stream
-#EXTINF:-1, Radio Suara Salatiga
-https://stream.zeno.fm/zemjsn21nk1tv
+#EXTINF:-1, Radio Suara PERTUNI Jawa Barat
+https://radio.pertunijabar.or.id:8000/128
 #EXTINF:-1, Radio Suara Sikka
 https://s24.alhastream.com:4110/radio
 #EXTINF:-1, Radio Suara Simpang Raya 107,1 FM
 https://c1.alhastream.com:1071/suarasimpangraya
-#EXTINF:-1, Radio Suara Tabalong
-http://scg.streamingmurah.com:8208/stream
 #EXTINF:-1, Radio Suara Umat
 https://a7.alhastream.com:4340/radio
 #EXTINF:-1, Radio Suara Victory
 https://void.idserverhost.com:8086/stream/;
 #EXTINF:-1, Radio Suara Wajar
 https://i.klikhost.com/8000/wajarfm
-#EXTINF:-1, Radio Sumber Kasih
-https://i.klikhost.com/8090/;stream
 #EXTINF:-1, Radio Sunnah Medan
 https://radioma.my.id/proxy/sunnahmedan/stream
 #EXTINF:-1, Radio Sushi FM
@@ -1495,8 +1315,6 @@ https://i.klikhost.com/8822/;
 https://r5.siar.us:8711/stream
 #EXTINF:-1, Radio Swara Mappi
 https://sv5.alhastream.com:4170/radio
-#EXTINF:-1, Radio Swara Semarang
-https://server.radioimeldafm.co.id/listen/swarasemarang/swarasemarang
 #EXTINF:-1, Radio Syifa
 https://radiosunnah.web.id/listen/radio-syifa/live
 #EXTINF:-1, Radio Syifa Banyuwangi
@@ -1507,8 +1325,8 @@ https://radiosunnah.web.id/listen/radio-syifa-blitar/live
 https://radiosunnah.web.id/listen/radio-syifa-surabaya/live
 #EXTINF:-1, Radio Tarbiyah Sunnah
 https://radioislamindonesia.com/tarbiyah.mp3
-#EXTINF:-1, Radio Telstar 102.7 FM
-https://stream-eu-nc.arenastreaming.com:5101/stream
+#EXTINF:-1, Radio Teman Sejati
+http://sci.streamingmurah.com:8094/;stream.mp3
 #EXTINF:-1, Radio Tentrem 96.2 FM (AUDIO HD) -  BSK Radio Network
 https://stream1.bskmedia.net/listen/jaringan_lampung/tentrem
 #EXTINF:-1, Radio Thomson Cilacap
@@ -1517,20 +1335,18 @@ https://i.klikhost.com/thomsoncilacap/stream
 https://pu.klikhost.com/proxy/tidarsakti/stream
 #EXTINF:-1, Radio Trendakwah FM
 https://radio.mitradio.com/listen/9._trendakwah_fm/radio.mp3
+#EXTINF:-1, Radio Trirama FM
+http://i.klikhost.com:8706/;
 #EXTINF:-1, Radio Tulungselapan FM 89.9
 https://void.idserverhost.com/8022/stream
 #EXTINF:-1, Radio Tulungselapan fm 89.9 mhz
 https://void.idserverhost.com/8022/stream
 #EXTINF:-1, Radio TV FM Cerita Kita
 https://a3.alhastream.com:4410/radio
-#EXTINF:-1, Radio Ujungkulon FM
-https://eradio.web.id/live
 #EXTINF:-1, Radio Unisia
 https://stream.radiounisia.com/stream/1/
 #EXTINF:-1, Radio UPI
 https://a3.siar.us:8240/radio.mp3
-#EXTINF:-1, Radio Utari FM Cilacap
-https://s5.alhastream.com:8220/radio
 #EXTINF:-1, Radio Volare
 https://streaming.volarefm.com/
 #EXTINF:-1, Radio Warna 104.2 FM
@@ -1545,16 +1361,16 @@ https://i.klikhost.com/8864/;
 https://sv.rti.my.id:8010/radio.mp3
 #EXTINF:-1, RadioQu Bogor
 https://icecast.radioqu.id/bogor
-#EXTINF:-1, RadioQu Kuningan
-https://live.radioqukuningan.com/;stream.mp3
+#EXTINF:-1, Rakom SR FM Malang
+https://pu.klikhost.com/proxy/srfm/stream
 #EXTINF:-1, Rama FM Bandung
 https://i.klikhost.com/8330/;
+#EXTINF:-1, Rama FM Cianjur
+https://i.klikhost.com/8334/;
 #EXTINF:-1, Rama FM Kampar
 https://sc.habeproradionetindonesia.id:8012/rama
 #EXTINF:-1, Rama FM Sukabumi
 https://i.klikhost.com/8338/;
-#EXTINF:-1, Ramapati Pasuruan
-https://icecast.pasuruankota.go.id/stream
 #EXTINF:-1, Rame FM
 https://a8.asurahosting.com:7160/radio.mp3
 #EXTINF:-1, RAS FM 95.5 Jakarta
@@ -1583,6 +1399,8 @@ https://uk16freenew.listen2myradio.com/live.mp3?typeportmount=s1_13256_stream_36
 https://sc.habeproradionetindonesia.id:8012/rbt
 #EXTINF:-1, RD Revival Rocks!
 https://stream.zeno.fm/wuznwqnzgk3uv
+#EXTINF:-1, RDK FM
+https://a1.siar.us/listen/rdk/radio.mp3
 #EXTINF:-1, RDK Fm Uin
 https://a1.siar.us/listen/rdk/radio.mp3
 #EXTINF:-1, Red Q FM
@@ -1603,16 +1421,12 @@ https://ssg.streamingmurah.com:8174/;
 https://pu.klikhost.com/proxy/radiobeda/stream
 #EXTINF:-1, Rodja FM Bandung
 https://radioislamindonesia.com/rodja-bandung.mp3
-#EXTINF:-1, Rodja Majalengka
-https://radioislamindonesia.com/rodja-majalengka.mp3
-#EXTINF:-1, Rodja Majalengka 93.1 FM
-https://radioislamindonesia.com/rodja-majalengka.mp3
+#EXTINF:-1, Ronggohadi FM
+https://radiocast.my.id/proxy/ronggohadifm/stream
 #EXTINF:-1, Rowasia FM
 https://a1.siar.us/listen/rowasiafm/rowasiafm.mp3
 #EXTINF:-1, RPI Radio Streaming
 https://stream.zeno.fm/tif8bz4ibldvv
-#EXTINF:-1, RPK Kukar FM
-https://stream.kukarkab.go.id/listen.mp3
 #EXTINF:-1, RRI - PRO1 Alor
 https://stream-node0.rri.co.id/streaming/41/9041/rrialorpro1.mp3
 #EXTINF:-1, RRI - Pro1 Bandung
@@ -1645,8 +1459,6 @@ https://stream-node2.rri.co.id/streaming/14/9214/rribandaacehpro1.mp3
 https://stream-node1.rri.co.id/streaming/12/9112/rrilampungpro1.mp3
 #EXTINF:-1, RRI Pro 1 - Banjarmasin
 https://stream-node0.rri.co.id/streaming/19/9019/rribanjarmasinpro1.mp3
-#EXTINF:-1, RRI Pro 1 - Banten
-https://stream-node0.rri.go.id/streaming/36/9036/rribantenpro1.mp3
 #EXTINF:-1, RRI Pro 1 - Batam
 https://stream-node0.rri.go.id/streaming/25/9125/rribatampro1.mp3
 #EXTINF:-1, RRI Pro 1 - Baubau
@@ -1655,8 +1467,6 @@ https://stream-node1.rri.go.id/streaming/37/9137/rribaubaupro1.mp3
 https://stream-node2.rri.co.id/streaming/11/9311/rribengkulupro1.mp3
 #EXTINF:-1, RRI Pro 1 - Biak
 https://stream-node0.rri.go.id/streaming/17/9117/rribiakpro1.mp3
-#EXTINF:-1, RRI Pro 1 - Bima
-https://stream-node0.rri.co.id/streaming/20/9120/rribimapro1.mp3
 #EXTINF:-1, RRI Pro 1 - Bintuhan
 https://stream-node2.rri.go.id/streaming/37/9237/rribintuhanpro1.mp3
 #EXTINF:-1, RRI Pro 1 - Bogor
@@ -1679,10 +1489,10 @@ https://stream-node0.rri.co.id/streaming/23/9023/rrijayapurapro1.mp3
 https://stream-node2.rri.go.id/streaming/40/9340/rrijemberpro1.mp3
 #EXTINF:-1, RRI Pro 1 - Kediri
 https://stream-node1.rri.go.id/streaming/20/9220/rrikediripro1.mp3
+#EXTINF:-1, RRI Pro 1 - Kendari
+https://stream-node2.rri.co.id/streaming/13/9313/rrikendaripro1.mp3
 #EXTINF:-1, RRI Pro 1 - Kupang
 https://stream-node2.rri.go.id/streaming/13/9213/rrikupangpro1.mp3
-#EXTINF:-1, RRI Pro 1 - Lhokseumawe
-https://stream-node1.rri.go.id/streaming/40/9140/rrilhokseumawepro1.mp3
 #EXTINF:-1, RRI Pro 1 - Madiun
 https://stream-node2.rri.go.id/streaming/18/9318/rrimadiunpro1.mp3
 #EXTINF:-1, RRI Pro 1 - Makassar
@@ -1703,14 +1513,10 @@ https://stream-node1.rri.go.id/streaming/13/9113/rrimatarampro1.mp3
 https://stream-node1.rri.go.id/streaming/36/9136/rrimeraukepro1.mp3
 #EXTINF:-1, RRI Pro 1 - Meulaboh
 https://stream-node2.rri.co.id/streaming/25/9325/rrimeulabohpro1.mp3
-#EXTINF:-1, RRI Pro 1 - Nias Selatan
-https://stream-node1.rri.co.id/streaming/20/9220/rriniasselatanpro1.mp3
 #EXTINF:-1, RRI Pro 1 - Nunukan
 https://stream-node2.rri.co.id/streaming/36/9336/rrinunukanpro1.mp3
 #EXTINF:-1, RRI Pro 1 - Padang
 https://stream-node0.rri.co.id/streaming/11/9111/rripadangpro1.mp3
-#EXTINF:-1, RRI Pro 1 - Palangkaraya
-https://stream-node2.rri.co.id/streaming/12/9312/rripalangkarayapro1.mp3
 #EXTINF:-1, RRI Pro 1 - Palembang
 https://stream-node0.rri.co.id/streaming/13/9013/rripalembangpro1.mp3
 #EXTINF:-1, RRI Pro 1 - Palu
@@ -1723,8 +1529,6 @@ https://stream-node0.rri.co.id/streaming/24/9124/rriranaipro1.mp3
 https://stream-node1.rri.co.id/streaming/16/9116/rrisamarindapro1.mp3
 #EXTINF:-1, RRI Pro 1 - Sampang
 https://stream-node1.rri.go.id/streaming/37/9137/rrisampangpro1.mp3
-#EXTINF:-1, RRI Pro 1 - Saumlaki
-https://stream-node2.rri.co.id/streaming/37/9337/rrisaumlakipro1.mp3
 #EXTINF:-1, RRI Pro 1 - Semarang
 https://stream-node0.rri.co.id/streaming/16/9016/rrisemarangpro1.mp3
 #EXTINF:-1, RRI Pro 1 - Serui
@@ -1737,28 +1541,18 @@ https://stream-node0.rri.co.id/streaming/23/9123/rrisintangpro1.mp3
 https://stream-node1.rri.go.id/streaming/17/9217/rrisorongpro1.mp3
 #EXTINF:-1, RRI Pro 1 - Sumenep
 https://stream-node0.rri.go.id/streaming/18/9118/rrisumeneppro1.mp3
-#EXTINF:-1, RRI Pro 1 - Sungailiat
-https://stream-node2.rri.co.id/streaming/14/9314/rrisngliatpro1.mp3
 #EXTINF:-1, RRI Pro 1 - Surabaya
 https://stream-node0.rri.co.id/streaming/18/9018/rrisurabayapro1.mp3
-#EXTINF:-1, RRI Pro 1 - Tahuna
-https://stream-node2.rri.go.id/streaming/16/9316/rritahunapro1.mp3
-#EXTINF:-1, RRI Pro 1 - Tanjungpinang
-https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro1.mp3
 #EXTINF:-1, RRI Pro 1 - Tarakan
 https://stream-node2.rri.go.id/streaming/23/9323/rritarakanpro1.mp3
 #EXTINF:-1, RRI Pro 1 - Ternate
 https://stream-node2.rri.co.id/streaming/15/9215/rriternatepro1.mp3
-#EXTINF:-1, RRI Pro 1 - Toli Toli
-https://stream-node2.rri.co.id/streaming/24/9324/rritolitolipro1.mp3
 #EXTINF:-1, RRI Pro 1 - Wamena
 https://stream-node1.rri.co.id/streaming/24/9224/rriwamenapro1.mp3
 #EXTINF:-1, RRI Pro 1 - Yogyakarta
 https://stream-node0.rri.go.id/streaming/17/9017/rrijogjapro1.mp3
 #EXTINF:-1, RRI Pro 1 Ambon
 https://stream-node2.rri.co.id/streaming/15/9315/rriambonpro1.mp3
-#EXTINF:-1, RRI Pro 1 Atambua
-https://stream-node1.rri.go.id/streaming/25/9225/rriatambuapro1.mp3
 #EXTINF:-1, RRI Pro 1 Bengkalis
 https://stream-node1.rri.go.id/streaming/37/9137/rribengkalispro1.mp3
 #EXTINF:-1, RRI Pro 1 Boven Digoel
@@ -1769,6 +1563,8 @@ https://stream-node1.rri.go.id/streaming/23/9223/rriendepro1.mp3
 https://stream-node1.rri.go.id/streaming/15/9115/rrigorontalopro1.mp3
 #EXTINF:-1, RRI Pro 1 Jambi
 https://stream-node1.rri.go.id/streaming/11/9211/rrijambipro1.mp3
+#EXTINF:-1, RRI Pro 1 Kaimana
+https://stream-node1.rri.co.id/streaming/36/9236/rrikaimanapro1.mp3
 #EXTINF:-1, RRI Pro 1 Labuan Bajo
 https://stream-node2.rri.go.id/streaming/37/9337/rrilabuanbajopro1.mp3
 #EXTINF:-1, RRI Pro 1 Medan
@@ -1777,8 +1573,6 @@ https://stream-node0.rri.go.id/streaming/11/9011/rrimedanpro1.mp3
 https://stream-node0.rri.co.id/streaming/12/9012/rripekanbarupro1.mp3
 #EXTINF:-1, RRI Pro 1 Purwokerto
 https://stream-node0.rri.go.id/streaming/19/9119/rripurwokertopro1.mp3
-#EXTINF:-1, RRI Pro 1 Sabang
-https://stream-node1.rri.co.id/streaming/36/9236/rrisabangpro1.mp3
 #EXTINF:-1, RRI Pro 1 Sambas
 https://stream-node1.rri.co.id/streaming/41/9141/rrisambaspro1.mp3
 #EXTINF:-1, RRI Pro 1 Sendawar
@@ -1798,9 +1592,7 @@ https://stream-node1.rri.go.id/streaming/41/9141/rritubanpro1.mp3
 #EXTINF:-1, RRI Pro 1 Way Kanan
 https://stream-node2.rri.co.id/streaming/37/9237/rriwaykanapro1.mp3
 #EXTINF:-1, RRI Pro 2
-https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro2.mp3
-#EXTINF:-1, RRI Pro 2 - Atambua
-https://stream-node1.rri.co.id/streaming/25/9225/rriatambuapro2.mp3
+https://stream-node1.rri.go.id/streaming/25/9025/rrijakartapro2.mp3
 #EXTINF:-1, RRI Pro 2 - Banda Aceh
 https://stream-node2.rri.go.id/streaming/14/9214/rribandaacehpro2.mp3
 #EXTINF:-1, RRI Pro 2 - Bandar Lampung
@@ -1831,8 +1623,6 @@ https://stream-node1.rri.go.id/streaming/11/9211/rrijambipro2.mp3
 https://stream-node0.rri.co.id/streaming/23/9023/rrijayapurapro2.mp3
 #EXTINF:-1, RRI Pro 2 - Kupang
 https://stream-node2.rri.go.id/streaming/13/9213/rrikupangpro2.mp3
-#EXTINF:-1, RRI Pro 2 - Lhokseumawe
-https://stream-node1.rri.go.id/streaming/40/9140/rrilhokseumawepro2.mp3
 #EXTINF:-1, RRI Pro 2 - Makassar
 https://stream-node0.rri.co.id/streaming/22/9022/rrimakasarpro2.mp3
 #EXTINF:-1, RRI Pro 2 - Malang
@@ -1849,8 +1639,6 @@ https://stream-node0.rri.go.id/streaming/11/9011/rrimedanpro2.mp3
 https://stream-node1.rri.go.id/streaming/36/9136/rrimeraukepro2.mp3
 #EXTINF:-1, RRI Pro 2 - Meulaboh
 https://stream-node2.rri.go.id/streaming/25/9325/rrimeulabohpro2.mp3
-#EXTINF:-1, RRI Pro 2 - Palangkaraya
-https://stream-node2.rri.go.id/streaming/12/9312/rripalangkarayapro2.mp3
 #EXTINF:-1, RRI Pro 2 - Palembang
 https://stream-node0.rri.go.id/streaming/13/9013/rripalembangpro2.mp3
 #EXTINF:-1, RRI Pro 2 - Palu
@@ -1877,14 +1665,10 @@ https://stream-node0.rri.go.id/streaming/23/9123/rrisintangpro2.mp3
 https://stream-node1.rri.co.id/streaming/17/9217/rrisorongpro2.mp3
 #EXTINF:-1, RRI Pro 2 - Sumenep
 https://stream-node0.rri.co.id/streaming/18/9118/rrisumeneppro2.mp3
-#EXTINF:-1, RRI Pro 2 - Sungailiat
-https://stream-node2.rri.co.id/streaming/14/9314/rrisngliatpro2.mp3
 #EXTINF:-1, RRI Pro 2 - Surabaya
 https://stream-node0.rri.go.id/streaming/18/9018/rrisurabayapro2.mp3
 #EXTINF:-1, RRI Pro 2 - Surakarta
 https://stream-node1.rri.co.id/streaming/19/9219/rrisurakartapro2.mp3
-#EXTINF:-1, RRI Pro 2 - Tanjungpinang
-https://stream-node2.rri.go.id/streaming/21/9221/rritjpinangpro2.mp3
 #EXTINF:-1, RRI Pro 2 - Tarakan
 https://stream-node2.rri.go.id/streaming/23/9323/rritarakanpro2.mp3
 #EXTINF:-1, RRI Pro 2 - Ternate
@@ -1907,12 +1691,10 @@ https://stream-node1.rri.go.id/streaming/13/9113/rrimatarampro2.mp3
 https://stream-node0.rri.go.id/streaming/11/9111/rripadangpro2.mp3
 #EXTINF:-1, RRI Pro 2 Pontianak
 https://stream-node1.rri.go.id/streaming/12/9212/rripontianakpro2.mp3
-#EXTINF:-1, RRI Pro 2 Tahuna
-https://stream-node2.rri.co.id/streaming/16/9316/rritahunapro2.mp3
 #EXTINF:-1, RRI Pro 3
 https://stream-node0.rri.co.id/streaming/14/9014/kbrn.mp3
 #EXTINF:-1, RRI Pro 4
-https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro4.mp3
+https://pro4-streaming.rri.go.id/rrijakartapro4.mp3
 #EXTINF:-1, RRI Pro 4 - Banda Aceh
 https://stream-node2.rri.go.id/streaming/14/9214/rribandaacehpro4.mp3
 #EXTINF:-1, RRI Pro 4 - Bandar Lampung
@@ -1953,14 +1735,10 @@ https://stream-node1.rri.go.id/streaming/12/9212/rripontianakpro4.mp3
 https://stream-node1.rri.go.id/streaming/16/9116/rrisamarindapro4.mp3
 #EXTINF:-1, RRI Pro 4 - Semarang
 http://stream-node0.rri.co.id:9016/rrisemarangpro4.mp3
-#EXTINF:-1, RRI Pro 4 - Sungailiat
-https://stream-node2.rri.go.id/streaming/14/9314/rrisngliatpro4.mp3
 #EXTINF:-1, RRI Pro 4 - Surabaya
 https://stream-node0.rri.go.id/streaming/18/9018/rrisurabayapro4.mp3
 #EXTINF:-1, RRI Pro 4 - Surakarta
 https://stream-node1.rri.go.id/streaming/19/9219/rrisurakartapro4.mp3
-#EXTINF:-1, RRI Pro 4 - Tanjungpinang
-https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro4.mp3
 #EXTINF:-1, RRI Pro 4 - Ternate
 https://stream-node2.rri.go.id/streaming/15/9215/rriternatepro4.mp3
 #EXTINF:-1, RRI Pro 4 - Yogyakarta
@@ -1971,8 +1749,6 @@ https://stream-node2.rri.go.id/streaming/15/9315/rriambonpro4.mp3
 https://stream-node0.rri.go.id/streaming/21/9021/rridenpasarpro4.mp3
 #EXTINF:-1, RRI Pro 4 Kupang
 https://stream-node2.rri.co.id/streaming/13/9213/rrikupangpro4.mp3
-#EXTINF:-1, RRI Pro 4 Palangkaraya
-https://stream-node2.rri.co.id/streaming/12/9312/rripalangkarayapro4.mp3
 #EXTINF:-1, RRI Pro 4 Pekanbaru
 https://stream-node0.rri.go.id/streaming/12/9012/rripekanbarupro4.mp3
 #EXTINF:-1, RRI Pro 5 Makassar
@@ -1995,6 +1771,8 @@ http://stm9.audiplushd.com.br:7456/;
 https://sradio.siar.us/live/sradio.m3u8
 #EXTINF:-1, Saburai FM
 https://azura2.primastream.com/listen/saburaifm/radio.mp3
+#EXTINF:-1, Sadang FM Purwakarta
+https://stream.pasopatiradio.com/sadangfm
 #EXTINF:-1, Safasindo FM
 https://radio.safasindo.com/listen/radio_safasindo/radio.mp3
 #EXTINF:-1, Sai Radio
@@ -2002,7 +1780,9 @@ https://a7.alhastream.com:4070/radio
 #EXTINF:-1, Salam Radio
 https://mediacp-eu1.arenastreaming.com:2020/stream/salamradio
 #EXTINF:-1, San Andreas FM
-https://stream.zeno.fm/fyqkn7lvxflvv
+https://stream.zeno.fm/h5aenxdy3f1uv
+#EXTINF:-1, SANews Radio
+https://s7.alhastream.com:8350/radio
 #EXTINF:-1, Sasando FM
 https://i.klikhost.com/8108/;
 #EXTINF:-1, SB FM Pare's Tembang Kenangan
@@ -2017,6 +1797,8 @@ https://stream.zeno.fm/pb3pe7y994zuv
 https://stream.pasopatiradio.com/sbsfm
 #EXTINF:-1, SCFM - Makassar
 https://stream.zeno.fm/rytqebykga0uv
+#EXTINF:-1, Seila 104.3 FM
+https://c4.siar.us:8102/stream
 #EXTINF:-1, Sejahtera FM
 https://sejahterafm.id/radio/stream
 #EXTINF:-1, Seputar Musik Radio
@@ -2029,6 +1811,8 @@ https://a2.siar.us:8020/radio.mp3
 https://stream.zeno.fm/nv041ckkfg0uv
 #EXTINF:-1, She Radio
 https://c4.siar.us/proxy/sheradio/stream
+#EXTINF:-1, Siaran Ichtus
+https://svara-stream.radioddns.net/ichthusfm
 #EXTINF:-1, SiFM 101.3
 https://i.klikhost.com/8184/stream
 #EXTINF:-1, Sipirok FM
@@ -2053,8 +1837,6 @@ https://a8.alhastream.com:8020//radio
 https://svara-stream.radioddns.net/jakarta_smoothfm_mp3
 #EXTINF:-1, Soka Radio
 https://i.klikhost.com/8692/stream
-#EXTINF:-1, Songgolangit FM
-http://45.32.103.238:8092/stream
 #EXTINF:-1, Sonora FM
 https://sonora-radio.arenastreaming.com/8130/stream
 #EXTINF:-1, Sonora FM Jakarta
@@ -2065,18 +1847,14 @@ https://mediacp-sg2.arenastreaming.com:8004/stream
 https://stream.zeno.fm/lcx7wuavkdbvv
 #EXTINF:-1, Soundtainment Radio
 https://stream.zeno.fm/3njt6ziylostv
-#EXTINF:-1, Spark Radio
-http://u.klikhost.com:7212/stream
 #EXTINF:-1, Spektrum PRSSNI Jawa Timur
 https://c4.siar.us:8022/stream
+#EXTINF:-1, Spenga Radio Mojokerto
+https://localhost.smpn3mojokerto.sch.id/stream
 #EXTINF:-1, SPFM 103.5
 https://i.klikhost.com/8712/stream
-#EXTINF:-1, Srinadi 99,7 FM
-http://srinadifm.onlivestreaming.net:9970/srinadifm
-#EXTINF:-1, Sriwijaya Radio
-http://sriwijaya.onlivestreaming.net:9430/stream
-#EXTINF:-1, Star FM 105.5
-http://radio.dnetprovider.id:8000/StarFM
+#EXTINF:-1, Spirit Online
+https://radio.spirittoc.com:8060/spirit_online
 #EXTINF:-1, Star FM Tegal
 https://a12.siar.us:8380/stream
 #EXTINF:-1, Star Music
@@ -2095,8 +1873,6 @@ https://stream.stylefmtasik.com/listen/stylefmtasik/stream
 https://i.klikhost.com:8044/;stream.nsv
 #EXTINF:-1, Suara As&#39;adiyah
 https://i.klikhost.com/8100/stream
-#EXTINF:-1, Suara Banyuasin LPPL
-https://ssg.streamingmurah.com:8050/;
 #EXTINF:-1, Suara Dangdut RRI Palembang
 https://stream-node2.rri.co.id/streaming/40/9340/dangdut.mp3
 #EXTINF:-1, Suara Giri FM
@@ -2115,20 +1891,12 @@ https://s5.alhastream.com:8160/radio.mp3
 https://eu1.fastcast4u.com/proxy/kiarafm?mp=%2F1
 #EXTINF:-1, Suara Salira
 https://live.suarasalira.com/listen/suarasalira/stream
-#EXTINF:-1, Suara Samarinda 91.7 FM
-https://i.klikhost.com/8244/;
 #EXTINF:-1, Suara Surabaya
 https://c5.siar.us/proxy/ssfm/stream
-#EXTINF:-1, Suara Waditra FM
-https://b.alhastream.com:5043/radio
 #EXTINF:-1, Suarasoneta
 https://a2.siar.us/listen/suarasoneta/radio.mp3
 #EXTINF:-1, SuaraSoneta Radio
 https://a2.siar.us/listen/suarasoneta/radio.mp3
-#EXTINF:-1, Suargo FM (Suara Gontor FM)
-https://c4.siar.us/proxy/suargofm/stream
-#EXTINF:-1, Sukses Radio
-https://pu.klikhost.com/proxy/suksesfm/stream
 #EXTINF:-1, Sun FM
 https://a1.siar.us/radio/8440/radio.mp3?1605496428
 #EXTINF:-1, Sun FM 103.5 Banjarmasin
@@ -2145,14 +1913,12 @@ https://a7.alhastream.com:4150/radioumj
 https://c5.siar.us:8000/stream
 #EXTINF:-1, Swara Minang Streaming
 https://stream.zeno.fm/0udavbj7uuquv
+#EXTINF:-1, Swaragama FM
+http://202.65.114.229:9314/;
 #EXTINF:-1, Synchronize Radio
 https://streaming.shoutcast.com/synchronizeradio
 #EXTINF:-1, T-Radio
 https://sukmben.radiogentara.com/radio/8140/stream
-#EXTINF:-1, Take Over
-https://pu.klikhost.com/proxy/takeover/stream
-#EXTINF:-1, TAKE OVER 105.6 FM
-https://pu.klikhost.com/proxy/takeover/stream
 #EXTINF:-1, Tara Bali Radio
 https://stream-51.zeno.fm/eeobfgyomq4tv?zs=-ra2D05BQhurmWn4BxfFfQ
 #EXTINF:-1, Tarakan FM
@@ -2173,14 +1939,10 @@ https://stream.zeno.fm/2avu6xguh2fvv
 https://stream.zeno.fm/wvm2y9azdnzuv
 #EXTINF:-1, The Rockin&#39; Life
 https://stream.radiojar.com/7csmg90fuqruv
-#EXTINF:-1, The Rockin' Life Bali
-https://stream.radiojar.com/9k28wsbu5k8uv
 #EXTINF:-1, The Rockin' Life Jakarta (TRL FM)
 https://stream.radiojar.com/7csmg90fuqruv
 #EXTINF:-1, The Triple A
 https://a6.siar.us/listen/thetriplea/stream
-#EXTINF:-1, Thomson Pemalang
-http://i.klikhost.com:8136/;
 #EXTINF:-1, Thomson Purwodadi
 https://i.klikhost.com/8054/;stream
 #EXTINF:-1, Tiara Net Radio Sebelumya Radio Tiara FM Sampang
@@ -2195,14 +1957,16 @@ https://a12.siar.us:8440/stream
 https://i.klikhost.com/8018/;super.mp3
 #EXTINF:-1, Tribanten FM
 https://stream.pasopatiradio.com/tribantenfm
-#EXTINF:-1, Tua Tua Keledai Radio
-https://tuatuakeledai.medisy.id/listen/tuatuakeledai/radio.mp3
+#EXTINF:-1, Tritara
+https://radio.spirittoc.com:8060/TRITARA
 #EXTINF:-1, TVR Parlemen Radio
 https://wowza.dpr.go.id/golive/livestream/playlist.m3u8
 #EXTINF:-1, TVR Sumatera Selatan
 https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8
 #EXTINF:-1, Unimma FM
 https://ssg.streamingmurah.com:8048/;
+#EXTINF:-1, Unisi FM
+https://studio1.indostreamers.com:8002/stream/1/
 #EXTINF:-1, UpRadio Semarang
 https://stream.tujuhcahaya.com/listen/radio_upradio_semarang/radio.mp3
 #EXTINF:-1, Urban 106.3 FM
@@ -2221,10 +1985,6 @@ http://vihope.i.streaming.id:8090/vihope
 http://b.alhastream.com:5115/radio
 #EXTINF:-1, VOA Indonesia
 https://voa-ingest.akamaized.net/hls/live/2035218/154_222L/playlist.m3u8
-#EXTINF:-1, Voks Radio 102 FM Bali
-https://svara-stream.radioddns.net/bali_voksradio_102fm
-#EXTINF:-1, VOKS Radio Bali
-https://svara-stream.radioddns.net/bali_voksradio_993fm
 #EXTINF:-1, VOKS Radio Bali 102 FM
 https://a3.alhastream.com:4010/radio
 #EXTINF:-1, Voks Radio Bali 993 FM
@@ -2233,12 +1993,6 @@ https://a3.alhastream.com:4000/radio
 https://svara-stream.radioddns.net/voksbandaaceh
 #EXTINF:-1, VOKS RADIO BANDUNG
 https://a7.alhastream.com:4000/radio
-#EXTINF:-1, VOKS Radio Jogja
-https://svara-stream.radioddns.net/yogyakarta_voksradio
-#EXTINF:-1, Voks Radio Medan
-https://svara-stream.radioddns.net/medan_voksradio
-#EXTINF:-1, VOKS Radio Ndeso
-https://svara-stream.radioddns.net/medan_voksndeso
 #EXTINF:-1, Voks Radio Surabaya
 https://svara-stream.radioddns.net/voks_surabaya
 #EXTINF:-1, Wangi Radio n Podcast
